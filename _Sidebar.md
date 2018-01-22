@@ -1,2 +1,3 @@
 - [Home](https://github.com/arguiot/KiwiDocs/wiki/)
 - [Getting Started](https://github.com/arguiot/KiwiDocs/wiki/Getting-Started)
+- [Configuration](https://github.com/arguiot/KiwiDocs/wiki/Configuration)
