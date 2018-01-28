@@ -1,10 +1,11 @@
-<div align="center">
+<div align="center"><img src="https://kiwidocs.js.org/img/logo.svg" width="300">
 <br>
 <h1>KiwiDocs</h1><br>
-A Math library for computation in JavaScript 
+🥝 The open-source documentation system.
+
 </div>
 
 # Welcome
-I'm happy 😊 to see that you're interested in TheoremJS. TheoremJS was created in order to replicate what can be done on Python in terms of mathematical computation. I'm sorry 😐 if this documentation is not perfect because I'm not a professional writer, and just writing this documentation is huge work. So if you have any questions, don't hesitate to open a new issue 😊.
+I'm happy 😊 to see that you're interested in the KiwiDocs 🥝 project. KiwiDocs 🥝 is a project that was designed to create a beautiful documentation for your GitHub project. So I made it in a way that you can just install it without rewriting everything. You can see it as an interface.
 
 I hope 🤞 you'll like it 😁.
